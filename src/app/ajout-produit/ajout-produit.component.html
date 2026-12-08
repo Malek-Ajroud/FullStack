@@ -1,0 +1,49 @@
+<div class="row justify-content-center">
+  <div class="col-md-8">
+    <h2 class="mb-4">{{ title }}</h2>
+    
+    <form [formGroup]="productForm" (ngSubmit)="onSubmit()" class="p-4 border rounded shadow-sm">
+
+      <div class="mb-3">
+        <label for="name" class="form-label">Nom du Produit *</label>
+        <input id="name" type="text" formControlName="name" class="form-control" placeholder="Nom du produit">
+        <div *ngIf="productForm.get('name')?.invalid && productForm.get('name')?.touched" class="text-danger">
+          Le nom du produit est requis.
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label for="description" class="form-label">Description *</label>
+        <textarea id="description" formControlName="description" class="form-control" rows="3" placeholder="Description du produit">
+        </textarea>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label for="price" class="form-label">Prix *</label>
+          <input id="price" type="number" formControlName="price" class="form-control" step="0.01">
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label for="stock" class="form-label">Stock *</label>
+          <input id="stock" type="number" formControlName="stock" class="form-control">
+        </div>
+      </div>
+      
+      <div class="mb-3">
+        <label for="category" class="form-label">Catégorie *</label>
+        <input id="category" type="text" formControlName="category" class="form-control" placeholder="Divans , Appliques , Luminaires , Lampes de chevet , Lampadaires , Plafonniers , Suspensions , Spots">
+      </div>
+
+      <div class="mb-3">
+        <label for="images" class="form-label">URLs des Images (séparées par des virgules)</label>
+        <input id="images" type="text" formControlName="images" class="form-control" placeholder="url_divan.png, url_applique.png, url_luminaire.png">
+      </div>
+
+      <button type="submit" class="btn btn-primary w-100" [disabled]="productForm.invalid">
+        {{ isEditMode ? 'Sauvegarder les Modifications' : 'Ajouter le Produit' }}
+      </button>
+
+    </form>
+  </div>
+</div>

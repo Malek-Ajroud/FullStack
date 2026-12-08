@@ -1,0 +1,141 @@
+{
+  "produits": [
+    {
+      "id": "prod001",
+      "name": "Applique murale",
+      "description": "Applique murale au design élégant, idéale pour créer une ambiance chaleureuse et raffinée. Elle diffuse une lumière douce qui met en valeur les murs et apporte une touche décorative moderne à votre intérieur.",
+      "price": 49.99,
+      "currency": "DT",
+      "stock": 50,
+      "category": "Eclairage",
+      "images": [
+        "assets/images/applique.png"
+      ]
+    },
+    {
+      "id": "prod002",
+      "name": "Salon",
+      "description": "Salon confortable et harmonieux, conçu pour offrir à la fois esthétique et bien-être. Ses lignes soignées et ses matériaux de qualité en font un espace convivial, parfait pour se détendre et recevoir.",
+      "price": 2499,
+      "currency": "DT",
+      "stock": 15,
+      "category": "Mobilier",
+      "images": [
+        "assets/images/salon.png"
+      ]
+    },
+    {
+      "id": "prod003",
+      "name": "Armoire",
+      "description": "Armoire fonctionnelle et élégante, offrant un espace de rangement optimal pour vos vêtements et accessoires. Son design intemporel s'intègre facilement à tous les styles d'intérieur.",
+      "price": 650,
+      "currency": "DT",
+      "stock": 10,
+      "category": "Rangement",
+      "images": [
+        "assets/images/coumidinou.jpg"
+      ]
+    },
+    {
+      "id": "prod004",
+      "name": "Coffre",
+      "description": "Coffre pratique et décoratif, idéal pour le rangement tout en apportant une touche authentique à votre intérieur. Solide et spacieux, il permet de conserver vos objets en toute sécurité.",
+      "price": 299.99,
+      "currency": "DT",
+      "stock": 5,
+      "category": "Rangement",
+      "images": [
+        "assets/images/coffremiroir.png"
+      ]
+    },
+    {
+      "id": "prod1766132467257",
+      "name": "Porte d'entrée",
+      "description": "Bois Acajou",
+      "price": 1199.99,
+      "currency": "USD",
+      "stock": 1,
+      "category": "Portes",
+      "images": [
+        "assets/images/applique.png"
+      ]
+    },
+    {
+      "id": "prod1766132464968",
+      "name": "Porte d'entrée",
+      "description": "Bois Acajou",
+      "price": 1199.99,
+      "currency": "USD",
+      "stock": 1,
+      "category": "Portes",
+      "images": [
+        "assets/images/applique.png"
+      ]
+    },
+    {
+      "id": "prod1766132468281",
+      "name": "Porte d'entrée",
+      "description": "Bois Acajou",
+      "price": 1199.99,
+      "currency": "USD",
+      "stock": 1,
+      "category": "Portes",
+      "images": [
+        "assets/images/applique.png"
+      ]
+    },
+    {
+      "id": "prod1766132467841",
+      "name": "Porte d'entrée",
+      "description": "Bois Acajou",
+      "price": 1199.99,
+      "currency": "USD",
+      "stock": 1,
+      "category": "Portes",
+      "images": [
+        "assets/images/applique.png"
+      ]
+    },
+    {
+      "id": "prod1766132468510",
+      "name": "Porte d'entrée",
+      "description": "Bois Acajou",
+      "price": 1199.99,
+      "currency": "USD",
+      "stock": 1,
+      "category": "Portes",
+      "images": [
+        "assets/images/applique.png"
+      ]
+    },
+    {
+      "id": "prod1766132704236",
+      "name": "QSQ",
+      "description": "Sqs",
+      "price": 144,
+      "currency": "USD",
+      "stock": 1,
+      "category": "sQ",
+      "images": [
+        "assets/images/applique.png"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat001",
+      "name": "Eclairage",
+      "description": "Appliques, lustres et luminaires artisanaux"
+    },
+    {
+      "id": "cat002",
+      "name": "Mobilier",
+      "description": "Salons, banquettes et meubles traditionnels"
+    },
+    {
+      "id": "cat003",
+      "name": "Rangement",
+      "description": "Armoires, coffres et meubles de rangement"
+    }
+  ]
+}

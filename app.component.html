@@ -1,0 +1,42 @@
+<header>
+  <button class="menu-toggle" [class.active]="menuOpen" (click)="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <div class="logo">
+    <img src="assets/logo.png" alt="Logo" class="logo-img" style="height: 120px;">
+  </div>
+
+  <nav [class.open]="menuOpen">
+    <ul>
+      <li><a routerLink="/" (click)="closeMenu()">Boutique en Ligne</a></li>
+      <li><a routerLink="/gestion-produits" (click)="closeMenu()">Gestion Produits</a></li>
+      <li><a routerLink="/new-produit" (click)="closeMenu()">Nouveaux Produits</a></li>
+      <li><a routerLink="/about" (click)="closeMenu()">A Propos</a></li>
+    </ul>
+  </nav>
+
+  <div class="cart-icon">
+    <a routerLink="/cart" class="btn btn-outline-primary">
+      <i class="bi bi-cart-fill"></i> Cart
+    </a>
+  </div>
+</header>
+
+<div class="container mt-4">
+  <div id="Présentation">
+    <h1 class="text-center">Bienvenue à l'Espace de vente des meubles artisanaux</h1>
+    <p class="text-center">Ce projet vise à créer un espace E-commerce de vente en ligne de meubles artisanaux tunisiens avec Angular (17).</p>
+  </div>
+  
+  <hr>
+
+  <router-outlet></router-outlet>
+</div>
+
+<footer>
+  <div class="text-center p-3 mt-4">
+    &copy; 2025/2026 Malek Ajroud
+  </div>
+</footer>
